@@ -1,0 +1,6 @@
+{
+  "name": "Yuta Store",
+  "description": "Premium Apps Pricelist - Yuta Store",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
